@@ -115,7 +115,7 @@ Some functions require data types to be passed into them as strings (`storage.re
 
 | Parameter | Lua Type | Additional Note |
 | --------- | -------- | --------------- |
-| `STR`  | String | 
-| `NUM` | Number   |
-| `BOOL`    | Boolean |
-| `OBJ`    | Table | Tables within tables are also deserialized.
+| `"STR"`  | String | 
+| `"NUM"` | Number   |
+| `"BOOL"`    | Boolean |
+| `"OBJ"`    | Table | Tables within tables are also deserialized.
