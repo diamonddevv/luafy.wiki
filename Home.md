@@ -1,5 +1,4 @@
 # Luafy Documentation
-_this is a work in progress!_
 
 ## Quick Start
 Luafy loads scripts with the `.lua` extension.
