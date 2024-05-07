@@ -35,7 +35,7 @@ This API interfaces with Data Storage; In vanilla Minecraft this can be queried 
       - `address` : String
          - The key in the storage NBT to read from
       - `type` : String
-         - The type of data to read. See [Explicit Data Types](https://github.com/diamonddevv/luafy/wiki/Documentation#explicit-data-types)
+         - The type of data to read. See [Explicit Data Types](https://github.com/diamonddevv/luafy/wiki#explicit-data-types)
    - Returns:
       - Data from the data storage.
       - Value (The type is defined by the `type` parameter) Since Lua has no concept of arrays, these are (currently) not supported.
