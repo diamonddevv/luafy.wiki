@@ -15,7 +15,7 @@ Luafy script identifiers follow the pattern: `<datapack namespace>:<path from 'l
 
 
 ### Callbacks
-`_callback_lua_scripts.json` should be placed in the `lua_scripts` directory, next to the scripts. Ensure it is named exactly like this.
+`_callback_lua_scripts.json` should be placed in the `lua_scripts` directory, next to the scripts. Ensure it is named exactly like this. See [section on Callbacks](#script-callbacks)
 
 ## Luafy APIs
 ### CommandApi
@@ -73,14 +73,16 @@ LuaObjects are not _actually_ objects; they're just tables with a fancy hat on. 
 |--|--|--|--|--|
 |--|--|--|--|--|
 
-### `StorageLuaObject` : extends `AbstractLuaObject`
+### `StorageLuaObject`
+**extends `AbstractLuaObject`**
 |Function|Purpose|Parameters|Returns|Notes
 |--|--|--|--|--|
 |`read`|Read data from storage **explicitly**.|- `address: string`<br>- `type: string`|`data: any`<br>Data read from storage. Type is explicitly defined at `type`.|See [Explicit Data Types](#explicit-data-types).
 |`write`|Write data to storage.|- `address: string`<br>- `data: any`|`nil`
 |`has`|Check whether data exists.|- `address: string`|`result: boolean`<br>`true` if storage has any data at `address`.
 
-### `EntityLuaObject` : extends `AbstractLuaObject`
+### `EntityLuaObject`
+**extends `AbstractLuaObject`**
 |Function|Purpose|Parameters|Returns|Notes
 |--|--|--|--|--|
 |`get_name`|Gets the name of the entity.|None|`name: string`|
@@ -93,7 +95,8 @@ LuaObjects are not _actually_ objects; they're just tables with a fancy hat on. 
 |`as_living`|Casts this to a `LivingEntityLuaObject`.|None|`living: table (LivingEntityLuaObject)`|
 |`as_player`|Casts this to a `PlayerEntityLuaObject`.|None|`player: table (PlayerEntityLuaObject)`|
 
-### `LivingEntityLuaObject` : extends `EntityLuaObject`
+### `LivingEntityLuaObject`
+**extends `EntityLuaObject`**
 |Function|Purpose|Parameters|Returns|Notes
 |--|--|--|--|--|
 |`get_mainhand`|Gets the stack in this entities main hand.|None|`stack: table (ItemStackLuaObject)`
@@ -103,13 +106,15 @@ LuaObjects are not _actually_ objects; they're just tables with a fancy hat on. 
 |`get_legs_stack`|Gets the stack on this entities legs.|None|`stack: table (ItemStackLuaObject)`
 |`get_feet_stack`|Gets the stack on this entities feet.|None|`stack: table (ItemStackLuaObject)`
 
-### `PlayerEntityLuaObject` : extends `LivingEntityLuaObject`
+### `PlayerEntityLuaObject`
+**extends `LivingEntityLuaObject`**
 |Function|Purpose|Parameters|Returns|Notes
 |--|--|--|--|--|
 |`dump_statistics`|Gets a table containing the full list of this players game statisitics. This is converted from a JSON Object.|None|`stats: table`|
 |`get_ender_chest_items`|Gets each ItemStack (as an ItemStackLuaObject) in the player's enderchest.|None|`stacks: table`|Returns table with array part containing ItemStackLuaObjects.
 
-### `ItemStackLuaObject` : extends `AbstractLuaObject`
+### `ItemStackLuaObject` 
+**extends `AbstractLuaObject`**
 |Function|Purpose|Parameters|Returns|Notes
 |--|--|--|--|--|
 |`get_id`|Gets the Identifier of the item this stack is of.|None|`id: string`|
@@ -117,7 +122,7 @@ LuaObjects are not _actually_ objects; they're just tables with a fancy hat on. 
 |`get_nbt`|Gets the NBT of this stack as a table.|None|`nbt: table`|
 |`set_nbt`|Sets the NBT of this stack.|`nbt: table`|`nil`| See [NBT / Lua Conversions](#nbt--lua-conversions).
 
-## Callbacks
+## Script Callbacks
 Callback Scripts are Luafy's way of calling scripts on certain game events. These are defined in `lua_scripts/_callback_lua_scripts.json` in JSON format.
 
 ### Callbacks File
