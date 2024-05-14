@@ -189,9 +189,9 @@ For most of the functions within Luafy to operate, various implicit conversions 
 |NBT Double|Lua Number|
 |NBT Compound|Lua Table (Map)|
 |NBT List|Lua Table (Array)|Lua Tables are indexed starting at one, whereas NBT Lists are indexed starting at zero. The index of an object in NBT is incremented by 1 when converted to Lua.
-|NBT ByteArray| LuaTable (Array)|Lua Tables are indexed starting at one, whereas NBT Lists are indexed starting at zero. The index of an object in NBT is incremented by 1 when converted to Lua.
-|NBT IntArray| LuaTable (Array)|Lua Tables are indexed starting at one, whereas NBT Lists are indexed starting at zero. The index of an object in NBT is incremented by 1 when converted to Lua.
-|NBT DoubleArray| LuaTable (Array)|Lua Tables are indexed starting at one, whereas NBT Lists are indexed starting at zero. The index of an object in NBT is incremented by 1 when converted to Lua.
+|NBT Byte Array| LuaTable (Array)|Lua Tables are indexed starting at one, whereas NBT Lists are indexed starting at zero. The index of an object in NBT is incremented by 1 when converted to Lua.
+|NBT Integer Array| LuaTable (Array)|Lua Tables are indexed starting at one, whereas NBT Lists are indexed starting at zero. The index of an object in NBT is incremented by 1 when converted to Lua.
+|NBT Long Array| LuaTable (Array)|Lua Tables are indexed starting at one, whereas NBT Lists are indexed starting at zero. The index of an object in NBT is incremented by 1 when converted to Lua.
 
 ## Explicit Data Types
 In some cases, an Explicit Conversion can take place instead of an implicit one. This ensures you get the type you want, and if the conversion is bad an error is thrown.
