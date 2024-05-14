@@ -202,4 +202,4 @@ In some cases, an Explicit Conversion can take place instead of an implicit one.
 |`"NUM"`|Number|Byte, Short, Integer, Long, Float, Double|
 |`"BOOL"`|Boolean|Byte|
 |`"OBJ"`|Table|Compound|Tables within tables are also deserialized.
-|`"LIST"`|Table|List, ByteArray, IntegerArray, LongArray |Table with Number indexes.
+|`"LIST"`|Table|List, Byte Array, Integer Array, Long Array |Table with Number indexes.
