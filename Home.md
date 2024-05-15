@@ -146,7 +146,7 @@ Callback Scripts are Luafy's way of calling scripts on certain game events. Thes
 This section aims to simply provide information about certain aspects of Luafy's design and structure; It may be useful, it may not be.
 
 ## Concepts to Java Location
-These may be helpful for pinpointing bugs:
+These may be helpful for pinpointing bugs; they are not accurate to the structure in this repository:
 |Luafy Concept|Java Package (if applicable)|Java Class (if applicable)|
 |--|--|--|
 |Lua Script Resource||`dev.diamond.luafy.resource.LuaScriptResourceLoader`|
